@@ -1,0 +1,24 @@
+app:
+  rule: person_phone
+video:
+  width: 640
+  height: 480
+  fps: 15
+rule_dog_chew:
+  window_ms: 3000
+  cooldown_ms: 300000
+  dwell_ms: 1500
+  enable_color_mask: true
+  sock_hsv_lo: [0, 80, 80]
+  sock_hsv_hi: [10, 255, 255]
+  proximity_px: 120
+jetstream:
+  enabled: false
+  url: nats://127.0.0.1:4222
+vlm:
+  fallback_on_unknown: true
+rule_person_phone:
+  window_ms: 3000
+  cooldown_ms: 300000
+  dwell_ms: 1200
+  proximity_px: 120

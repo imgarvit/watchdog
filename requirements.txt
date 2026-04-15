@@ -1,0 +1,31 @@
+streamlit==1.36.0
+streamlit-webrtc==0.47.1
+opencv-python==4.9.0.80
+numpy==1.26.4
+av==12.0.0
+# pynats removed: use nats-py (modern client) if you need JetStream
+nats-py==2.7.2
+ulid-py==1.1.0
+PyYAML==6.0.2
+
+# Detection
+ultralytics==8.3.77
+
+# VLM API
+openai==1.39.0
+python-dotenv==1.0.1
+requests>=2.31.0
+flask
+websocket-client
+
+# FastAPI sidecar for MJPEG streaming
+fastapi>=0.100.0
+uvicorn>=0.22.0
+websockets>=11.0.0
+python-multipart>=0.0.6
+starlette>=0.28.0
+
+# Optional for YOLO demo (install if you plan to enable YOLODetector):
+# opencv-python already included; for specific ONNX/torch models add onnxruntime or torch as needed
+# onnxruntime==1.15.0
+# torch==2.2.0
