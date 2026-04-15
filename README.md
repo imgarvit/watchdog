@@ -40,7 +40,6 @@ What’s included
 
 Notes
 
-- This is a demo scaffold. Replace the placeholder dog detector and color-proxy with real detectors (YOLO) later.
 - Clips are written to `media/clips/` relative to the repo.
 
 Optional YOLO demo
